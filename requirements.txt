@@ -1,0 +1,11 @@
+streamlit
+PyMuPDF
+nltk
+python-dotenv
+pdfplumber
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+faiss-cpu
+sentence-transformers

@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+temp_resume.pdf
+.streamlit/
+venv/
+env/
+.ipynb_checkpoints/
+*.pdf
+!example.pdf
